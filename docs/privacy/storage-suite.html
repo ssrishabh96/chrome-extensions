@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StorageSuite — Privacy Policy</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.7;
+            color: #1a1a1a;
+            background: #fafafa;
+            padding: 2rem 1rem;
+        }
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 12px;
+            padding: 3rem;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+        }
+        h1 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+            color: #111;
+        }
+        h2 {
+            font-size: 1.3rem;
+            margin-top: 2rem;
+            margin-bottom: 0.75rem;
+            color: #222;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 0.3rem;
+        }
+        h3 {
+            font-size: 1.1rem;
+            margin-top: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: #333;
+        }
+        p {
+            margin-bottom: 0.75rem;
+        }
+        ul, ol {
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        li {
+            margin-bottom: 0.4rem;
+        }
+        code {
+            background: #f0f0f0;
+            padding: 0.15rem 0.4rem;
+            border-radius: 4px;
+            font-size: 0.9em;
+        }
+        strong {
+            color: #111;
+        }
+        .back-link {
+            display: inline-block;
+            margin-top: 2rem;
+            color: #4a90d9;
+            text-decoration: none;
+        }
+        .back-link:hover { text-decoration: underline; }
+        .footer {
+            margin-top: 3rem;
+            padding-top: 1rem;
+            border-top: 1px solid #eee;
+            font-size: 0.85rem;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>StorageSuite Privacy Policy</h1>
+<br>
+<p><strong>Last Updated:</strong> August 7, 2026</p>
+<br>
+<h2>Overview</h2>
+<br>
+<p>StorageSuite is a Chrome DevTools extension that inspects browser storage (localStorage, sessionStorage, cookies, and IndexedDB) for the currently inspected page. It is designed with privacy as a core principle.</p>
+<br>
+<h2>Data Collection</h2>
+<br>
+<p><strong>StorageSuite does NOT collect, transmit, or share any user data.</strong></p>
+<br>
+<h3>What StorageSuite accesses:</h3>
+<ul>
+<li><strong>localStorage</strong> — Read/write via `chrome.devtools.inspectedWindow.eval()`</li>
+<li><strong>sessionStorage</strong> — Read/write via `chrome.devtools.inspectedWindow.eval()`</li>
+<li><strong>Cookies</strong> — Read via `chrome.cookies` API for the inspected page's origin</li>
+<li><strong>IndexedDB</strong> — Read/write via `chrome.devtools.inspectedWindow.eval()`</li>
+</ul>
+<br>
+<h3>Where data stays:</h3>
+<ul>
+<li><strong>All data remains in your browser.</strong> Storage data is read from the inspected page and displayed in the DevTools panel. It is never sent to any external server.</li>
+<li><strong>Snapshots</strong> are saved locally using `chrome.storage.local` and never leave your machine.</li>
+<li><strong>Exported files</strong> are saved to your local filesystem via the browser's download mechanism.</li>
+</ul>
+<br>
+<h3>What we store locally:</h3>
+<ul>
+<li>Theme preference (dark/light)</li>
+<li>Snapshot data (your saved storage states)</li>
+<li>Usage count (for review prompt timing — no identifying information)</li>
+</ul>
+<br>
+<h2>Permissions Explained</h2>
+<br>
+<p>| Permission | Why |</p>
+<p>|---|---|</p>
+<p>| <code>storage</code> | Save snapshots and preferences locally |</p>
+<p>| <code>cookies</code> | Read cookies for the inspected page (including httpOnly) |</p>
+<p>| <code>scripting</code> | Required for <code>inspectedWindow.eval()</code> to read page storage |</p>
+<p>| <code>activeTab</code> | Access the currently inspected tab |</p>
+<p>| <code><all_urls></code> (host) | DevTools must access cookies for any origin being inspected |</p>
+<br>
+<h2>Third-Party Services</h2>
+<br>
+<p>StorageSuite uses <strong>zero</strong> third-party services, analytics, or tracking. No Google Analytics, no Mixpanel, no Sentry, nothing.</p>
+<br>
+<h2>Security Considerations</h2>
+<br>
+<ul>
+<li><strong>Snapshots may contain sensitive data</strong> including authentication cookies and session tokens. StorageSuite warns you when exporting snapshots that contain auth-related cookies.</li>
+<li><strong>Never share snapshot files</strong> with untrusted parties, as they could contain session credentials.</li>
+<li>We recommend using the redact option when sharing snapshots for debugging purposes.</li>
+</ul>
+<br>
+<h2>Open Source</h2>
+<br>
+<p>StorageSuite's source code is available for audit. We believe transparency is the foundation of trust.</p>
+<br>
+<h2>Contact</h2>
+<br>
+<p>For privacy questions or concerns, please open an issue on our GitHub repository.</p>
+<br>
+<h2>Changes</h2>
+<br>
+<p>We will update this policy as needed. Material changes will be noted in the CHANGELOG.</p>
+        <a class="back-link" href="index.html">← All Extensions</a>
+        <div class="footer">
+            <p>© 2026 StorageSuite. This privacy policy is effective as of August 7, 2026.</p>
+        </div>
+    </div>
+</body>
+</html>

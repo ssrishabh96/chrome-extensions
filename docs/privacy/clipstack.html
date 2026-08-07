@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClipStack — Privacy Policy</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.7;
+            color: #1a1a1a;
+            background: #fafafa;
+            padding: 2rem 1rem;
+        }
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 12px;
+            padding: 3rem;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+        }
+        h1 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+            color: #111;
+        }
+        h2 {
+            font-size: 1.3rem;
+            margin-top: 2rem;
+            margin-bottom: 0.75rem;
+            color: #222;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 0.3rem;
+        }
+        h3 {
+            font-size: 1.1rem;
+            margin-top: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: #333;
+        }
+        p {
+            margin-bottom: 0.75rem;
+        }
+        ul, ol {
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        li {
+            margin-bottom: 0.4rem;
+        }
+        code {
+            background: #f0f0f0;
+            padding: 0.15rem 0.4rem;
+            border-radius: 4px;
+            font-size: 0.9em;
+        }
+        strong {
+            color: #111;
+        }
+        .back-link {
+            display: inline-block;
+            margin-top: 2rem;
+            color: #4a90d9;
+            text-decoration: none;
+        }
+        .back-link:hover { text-decoration: underline; }
+        .footer {
+            margin-top: 3rem;
+            padding-top: 1rem;
+            border-top: 1px solid #eee;
+            font-size: 0.85rem;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy — ClipStack: Clipboard History Manager & Search</h1>
+<br>
+<p><strong>Last updated:</strong> August 7, 2026</p>
+<br>
+<h2>Overview</h2>
+<br>
+<p>ClipStack is built with privacy as the #1 principle. Your clipboard data never leaves your device.</p>
+<br>
+<h2>Data Collection</h2>
+<br>
+<h3>What we collect</h3>
+<ul>
+<li><strong>Nothing.</strong> ClipStack does not collect, transmit, or store any data on external servers.</li>
+</ul>
+<br>
+<h3>What stays on your device</h3>
+<ul>
+<li>Your clipboard history (text you copy within Chrome)</li>
+<li>Your pinned clips and settings</li>
+<li>Usage statistics (open count, feature usage — stored locally only)</li>
+</ul>
+<br>
+<h2>How ClipStack Works</h2>
+<br>
+<ol>
+<li>When you copy text on a Chrome web page, ClipStack's content script captures the text through the browser's standard copy event</li>
+<li>The text is stored in `chrome.storage.local` — Chrome's built-in local storage that never syncs externally</li>
+<li>All data remains on your device at all times</li>
+</ul>
+<br>
+<h2>Sensitive Data Protection</h2>
+<br>
+<p>ClipStack automatically detects potentially sensitive data (credit card numbers, SSN patterns, API keys) and:</p>
+<ul>
+<li>Masks them in the display by default</li>
+<li>Offers an option to auto-delete sensitive clips</li>
+<li>Excludes password field copies by default</li>
+</ul>
+<br>
+<h2>Third-Party Services</h2>
+<br>
+<p>ClipStack uses <strong>zero</strong> third-party services, analytics, or tracking. There are no:</p>
+<ul>
+<li>Analytics SDKs</li>
+<li>Advertising networks</li>
+<li>External API calls</li>
+<li>Data sharing of any kind</li>
+</ul>
+<br>
+<h2>Permissions Explained</h2>
+<br>
+<p>| Permission | Why |</p>
+<p>|---|---|</p>
+<p>| <code>storage</code> | Save your clipboard history locally on your device |</p>
+<p>| <code>activeTab</code> | Inject the tiny content script that listens for copy events |</p>
+<p>| <code>clipboardRead</code> | Read clipboard content when you interact with ClipStack |</p>
+<p>| <code>scripting</code> | Programmatically inject the content script into pages |</p>
+<p>| <code>alarms</code> | Periodic cleanup of old clipboard entries |</p>
+<br>
+<h2>Data Retention</h2>
+<br>
+<ul>
+<li>Clipboard history is kept up to your configured maximum (default: 200 items)</li>
+<li>Oldest unpinned items are automatically removed when the limit is reached</li>
+<li>You can clear all history at any time from the extension popup</li>
+<li>Uninstalling ClipStack removes all data</li>
+</ul>
+<br>
+<h2>Children's Privacy</h2>
+<br>
+<p>ClipStack does not knowingly collect data from anyone, including children under 13.</p>
+<br>
+<h2>Changes</h2>
+<br>
+<p>If this policy changes, the update will be reflected in the extension's next version with a changelog entry.</p>
+<br>
+<h2>Contact</h2>
+<br>
+<p>For privacy questions, reach out via the Chrome Web Store listing or open an issue on GitHub.</p>
+        <a class="back-link" href="index.html">← All Extensions</a>
+        <div class="footer">
+            <p>© 2026 ClipStack. This privacy policy is effective as of August 7, 2026.</p>
+        </div>
+    </div>
+</body>
+</html>
